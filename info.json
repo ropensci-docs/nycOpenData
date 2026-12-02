@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "8a37ddf8cd3f831009c1733d56406ac572fea178",
+    "author": "Christian A. Martinez <c.martinez0@outlook.com>",
+    "time": "2026-12-02T15:03:48Z",
+    "files": 1,
+    "merge": false,
+    "message": "Update paper.md manuscript\n"
+  },
+  "repo": "https://github.com/ropensci/nycOpenData",
+  "pkg": "nycOpenData",
+  "time": "2026-12-02T15:47:24Z"
+}
